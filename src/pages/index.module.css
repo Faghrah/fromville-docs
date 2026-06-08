@@ -1,0 +1,65 @@
+.heroBanner {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.85)),
+    url('/img/characters/boyd.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.warning {
+  font-size: 1.2rem;
+  color: #ffcc66;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+.title {
+  font-size: 4.5rem;
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.cardsSection {
+  padding: 4rem 0;
+  background: #151515;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  background: #242424;
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid #444;
+  color: white;
+}
+
+.card h2 {
+  margin-bottom: 1rem;
+}
+
+.card a {
+  font-weight: bold;
+}
